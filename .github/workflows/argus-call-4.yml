@@ -1,0 +1,8 @@
+name: argus-call-4
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/send_email.yml
+    with:
+      message: "x\"; touch /tmp/pwned_message; ls; exit 1; #"
